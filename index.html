@@ -201,8 +201,8 @@
         <h2 class="rule centered">Contact</h2>
         <p>Complete the form below to get in touch with Jennifer Claessen:</p>
 
-        <!-- Form is sent by Formspree (free). Replace YOUR_FORM_ID after signing up at formspree.io -->
-        <form class="form" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <!-- Messages are sent by Formspree (formspree.io), free plan: 50 a month -->
+        <form class="form" id="contact-form" action="https://formspree.io/f/xpprobqb" method="POST">
           <label>First name *<input name="first_name" required autocomplete="given-name"></label>
           <label>Last name *<input name="last_name" required autocomplete="family-name"></label>
           <label class="full">Email *<input type="email" name="email" required autocomplete="email"></label>
@@ -250,10 +250,6 @@
     const status = form.querySelector('.form-status');
     form.addEventListener('submit', async ev => {
       ev.preventDefault();
-      if (form.action.includes('YOUR_FORM_ID')) {
-        status.textContent = 'The contact form is not connected yet.';
-        return;
-      }
       status.textContent = 'Sending…';
       try {
         const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
