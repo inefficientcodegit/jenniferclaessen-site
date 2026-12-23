@@ -161,7 +161,7 @@ h1, h2, h3 { font-family: var(--serif-display); font-weight: 700; line-height: 1
 .books, .contact { position: relative; overflow: hidden; }
 .deco { position: absolute; pointer-events: none; user-select: none; }
 .deco--books { width: 170px; top: 40px; right: max(16px, calc(50% - 330px)); transform: rotate(-8deg); }
-.deco--contact { width: 120px; bottom: 80px; left: max(0px, calc(50% - 520px)); transform: rotate(18deg); }
+.deco--contact { width: min(200px, calc(50% - 340px)); right: 0; bottom: 0; } /* unrotated: sleeve runs off the bottom-right corner */
 
 .book { transition: transform .2s ease, box-shadow .2s ease; }
 .book:hover { transform: translateY(-6px) rotate(-.4deg); box-shadow: 0 14px 30px rgba(0,0,0,.12); }
